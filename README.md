@@ -1,4 +1,4 @@
-﻿# FireHEN
+﻿# PS5 Catalog
 
-Home of FireHEN for PS5. Catalog for payloads, homebrew, cheats and patches.
+Catalog for PS5 payloads, homebrew, cheats and patches.
 
