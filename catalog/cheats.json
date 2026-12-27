@@ -1,1 +1,5 @@
-{ "sources": [] }
+{
+  "sources": [
+    { "name": "PS5_Cheats", "repo": "https://github.com/etaHEN/PS5_Cheats", "zip": "https://github.com/etaHEN/PS5_Cheats/archive/refs/heads/main.zip", "lists": { "json": "https://raw.githubusercontent.com/etaHEN/PS5_Cheats/main/json.txt", "shn": "https://raw.githubusercontent.com/etaHEN/PS5_Cheats/main/shn.txt", "mc4": "https://raw.githubusercontent.com/etaHEN/PS5_Cheats/main/mc4.txt" }, "naming": "{titleid}_{version}.{format}" }
+  ]
+}

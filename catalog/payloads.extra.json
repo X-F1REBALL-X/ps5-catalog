@@ -1,0 +1,5 @@
+{
+  "sources": [
+    { "name": "ps5-payloads-mirror", "site": "https://itsplk.github.io/ps5-payloads-mirror/", "repo": "https://github.com/itsPLK/ps5-payloads-mirror", "index": "https://raw.githubusercontent.com/itsPLK/ps5-payloads-mirror/main/payloads_v2.json" }
+  ]
+}

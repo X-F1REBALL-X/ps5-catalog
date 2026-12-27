@@ -1,1 +1,1 @@
-{ "payloads": "catalog/payloads.json", "homebrew": "catalog/homebrew.json", "cheats": "catalog/cheats.json", "patches": "catalog/patches.json" }
+{ "payloads": "catalog/payloads.json", "payloads_extra": "catalog/payloads.extra.json", "homebrew": "catalog/homebrew.json", "cheats": "catalog/cheats.json", "patches": "catalog/patches.json" }

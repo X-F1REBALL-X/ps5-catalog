@@ -1,1 +1,7 @@
-{ "apps": [] }
+{
+  "apps": [],
+  "sources": [
+    { "name": "ps5-homebrew-catalog", "repo": "https://github.com/darkxex/ps5-homebrew-catalog", "api": "https://prosperostore.net/api/v1/", "type": "native apps" },
+    { "name": "JobeesLair-Homebrew", "repo": "https://github.com/JVK3R/JobeesLair-Homebrew", "index": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json", "type": "apps, payloads, tools" }
+  ]
+}
